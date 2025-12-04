@@ -1,0 +1,171 @@
+/* ---------- BASE ---------- */
+
+body {
+  background-color: #D9C7FF;         /* Lavender */
+  color: #2A1E46;                   /* Very dark purple */
+  font-family: "Lora", serif;
+  font-size: 17px;
+  font-weight: lighter;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  font-family: "Roboto", sans-serif;
+}
+
+h1 {
+  color: #6D42CE;                   /* Deep violet */
+  font-size: 32px;
+  font-weight: 900;
+  margin-top: 0;
+}
+
+h2 {
+  color: #6D42CE;                   /* Deep violet */
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+a {
+  font-family: "Roboto", sans-serif;
+  text-decoration: none;
+  color: #6D42CE;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+a:hover {
+  color: #FF62C0;                  /* Neon pink */
+  transition: 0.2s;
+}
+
+/* ---------- CONTAINER ---------- */
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+/* ---------- CARDS ---------- */
+
+.section {
+  margin-bottom: 24px;
+}
+
+.card-white {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 14px;
+
+  border: 3px solid #C5A3FF;       /* Soft purple */
+  box-shadow: 0 6px 24px rgba(109, 66, 206, 0.15); 
+
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.card-white:hover {
+  border-color: #6D42CE;            /* deep violet */
+  box-shadow: 0 10px 32px rgba(109, 66, 206, 0.25);
+  transition: 0.25s ease-in-out;
+}
+
+/* ---------- PROFILE IMAGE ---------- */
+
+#about img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 16px auto;
+  display: block;
+
+  border: 4px solid #C5A3FF;
+  box-shadow: 0 4px 16px rgba(109, 66, 206, 0.25);
+}
+
+/* ---------- PARAGRAPHS ---------- */
+
+.section p {
+  line-height: 1.7;
+  color: #2A1E46;
+}
+
+/* ---------- BUTTON ---------- */
+
+.portfolio-btn {
+  display: inline-block;
+  padding: 12px 30px;
+
+  background: #6D42CE;              /* deep violet */
+  color: #fff;
+
+  font-size: 17px;
+  font-weight: 600;
+  border-radius: 30px;
+
+  box-shadow: 0 4px 12px rgba(109, 66, 206, 0.25);
+  transition: 0.2s ease;
+  margin-top: 10px;
+}
+
+.portfolio-btn:hover {
+  background: #FF62C0;
+  color: #fff; /* <-- AJOUT IMPORTANT */
+  box-shadow: 0 6px 20px rgba(255, 98, 192, 0.35);
+}
+
+/* ---------- SOCIAL ICONS ---------- */
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  margin-top: 12px;
+}
+
+.social-icons i {
+  font-size: 38px;
+  color: #6D42CE;
+  transition: 0.2s;
+}
+
+.social-icons i:hover {
+  color: #FF62C0;
+  transform: scale(1.15);
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 600px) {
+  body {
+    font-size: 15px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .card-white {
+    padding: 18px;
+    border-width: 2px;
+  }
+
+  #about img {
+    width: 110px;
+    height: 110px;
+  }
+
+  .container {
+    width: 95%;
+    margin: 20px auto;
+  }
+}
